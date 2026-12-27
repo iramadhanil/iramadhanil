@@ -1,0 +1,21 @@
+### Ichwan Ramadhanil
+
+Applied AI engineer in manufacturing, based in Tokyo. I work on site with engineering and cost teams, build LLM agents and data tools with the people who use them, and write the Python and SQL myself.
+
+At CBS Techno I am embedded at Hino Motors, working on LLM agent workflows, read-only SQL tools for agents, RAG search and cost analysis. That code is confidential, so the projects here show the same kind of work on public or simulated data.
+
+| Project | What it shows |
+|---|---|
+| [Shop-Floor MCP Toolkit](https://github.com/iramadhanil/shopfloor-mcp) | Giving an LLM agent read-only, logged access to machine signals (OPC UA) and production records (MES), with a test harness that replays its tool calls. Python, TypeScript |
+| [LLM SQL Assistant](https://github.com/iramadhanil/llm-sql-assistant) | Questions in English or Japanese answered with checked SQL. Prompt and context design raised accuracy on 10 held-out questions from 40% to 90%. Python |
+| [Cost-to-Serve Analytics](https://github.com/iramadhanil/cost-to-serve-analytics) | Where freight money leaks in 96,478 delivered orders. SQL, Python, Power BI |
+| [Target Costing Workbench](https://github.com/iramadhanil/target-costing-workbench) | What a part should cost, as a Python model and an Excel twin that check each other |
+| [Market-Data Alert Service](https://github.com/iramadhanil/market-data-alert-service) | A monitoring bot I ran as a systemd service on a Linux server. Python |
+
+**Works with:** Python, SQL, TypeScript, LLM agents and tool calling, RAG, MCP, LLM evaluation, OPC UA, Power BI, Excel (Power Query, VBA), Linux
+
+**Background:** B.Sc. Electrical Engineering, Institut Teknologi Bandung. English, Japanese (JLPT N2 equivalent), Indonesian.
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/iramadhanil)
+
+日本の製造現場で、LLMエージェントとデータツールを開発しているApplied AIエンジニアです。日本語でもお気軽にご連絡ください。
