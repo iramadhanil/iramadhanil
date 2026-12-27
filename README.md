@@ -1,6 +1,6 @@
 ### Ichwan Ramadhanil
 
-Applied AI engineer in manufacturing, based in Tokyo. I work on site with engineering and cost teams, build LLM agents and data tools with the people who use them, and write the Python and SQL myself.
+Applied AI engineer in manufacturing, based in Tokyo. I work on site with engineering and cost teams and build LLM agents and data tools in Python and SQL with the people who use them.
 
 At CBS Techno I am embedded at Hino Motors, working on LLM agent workflows, read-only SQL tools for agents, RAG search and cost analysis. That code is confidential, so the projects here show the same kind of work on public or simulated data.
 
