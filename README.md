@@ -1,6 +1,6 @@
 ### Ichwan Ramadhanil
 
-Forward Deployed Engineer working on site with manufacturing clients in Japan, based in Tokyo. I scope problems with users, build and test Python, SQL, RAG, and LLM tools, and work across English- and Japanese-speaking stakeholders.
+Applied AI Engineer building LLM and RAG tools and data pipelines side by side with the teams that use them, based in Tokyo. Results are checked against audited or human-reviewed data. I work in English and Japanese.
 
 My client work at CBS Techno is confidential, so the projects here show the same kind of work on public or simulated data.
 
@@ -10,7 +10,7 @@ My client work at CBS Techno is confidential, so the projects here show the same
 | [LLM SQL Assistant](https://github.com/iramadhanil/llm-sql-assistant) | Questions in English or Japanese answered with checked SQL. Prompt and schema-context design raised accuracy from 21 to 26 of 30 test questions, and from 4 to 9 of 10 held-out questions. Python |
 | [Cost-to-Serve Analytics](https://github.com/iramadhanil/cost-to-serve-analytics) | Where freight money leaks in 96,478 delivered orders. SQL, Python, Power BI |
 | [Target Costing Workbench](https://github.com/iramadhanil/target-costing-workbench) | What a part should cost, as a Python model and an Excel twin that check each other |
-| [Market-Data Alert Service](https://github.com/iramadhanil/market-data-alert-service) | A monitoring bot I ran as a systemd service on a Linux server. Python |
+| [Market-Data Alert Service](https://github.com/iramadhanil/market-data-alert-service) | A pro bono monitoring bot I ran as a systemd service on a Linux server for about 12 active users. Python |
 
 **Works with:** Python, SQL, TypeScript, LLM agents and tool calling, RAG, MCP, LLM evaluation, REST APIs, Google Cloud, CI/CD (GitHub Actions), OPC UA, Power BI, Excel (Power Query, VBA), Linux
 
@@ -18,4 +18,4 @@ My client work at CBS Techno is confidential, so the projects here show the same
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/iramadhanil)
 
-日本の製造業のお客様先に常駐し、データ・AIツールを開発しているForward Deployed Engineerです。日本語でもお気軽にご連絡ください。
+LLM・RAGツールとデータパイプラインを、利用する部門のすぐ隣で開発するApplied AI Engineerです。日本語でもお気軽にご連絡ください。
